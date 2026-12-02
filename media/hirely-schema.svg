@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 315" role="img" aria-labelledby="title desc">
+<title id="title">Hirely order relationships</title>
+<desc id="desc">Order.client_id references Client.user_id, Order.service_id references Service.service_id, and Order.freelancer_id references Freelancer.user_id.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#59704c"/></marker></defs>
+<rect width="480" height="315" fill="#e7eeda"/>
+<g fill="none" stroke="#59704c" stroke-width="2" marker-end="url(#arrow)">
+<path d="M195 143H230V67H271"/><path d="M195 170H271"/><path d="M195 197H230V262H271"/>
+</g>
+<rect x="18" y="85" width="177" height="135" rx="7" fill="#183a31"/>
+<g fill="#fff" font-family="system-ui,sans-serif"><text x="34" y="116" font-size="23" font-weight="600">Order</text>
+<g font-family="monospace" font-size="15" fill="#e0edcb"><text x="34" y="148">client_id</text><text x="34" y="175">service_id</text><text x="34" y="202">freelancer_id</text></g></g>
+<g fill="#f7f8f2" stroke="#a9baa0"><rect x="275" y="23" width="184" height="68" rx="7"/><rect x="275" y="126" width="184" height="68" rx="7"/><rect x="275" y="218" width="184" height="68" rx="7"/></g>
+<g fill="#152d27" font-family="system-ui,sans-serif" font-size="20" font-weight="600"><text x="290" y="52">Client</text><text x="290" y="155">Service</text><text x="290" y="247">Freelancer</text></g>
+<g fill="#495e53" font-family="monospace" font-size="15"><text x="290" y="76">user_id</text><text x="290" y="179">service_id</text><text x="290" y="271">user_id</text></g>
+</svg>
